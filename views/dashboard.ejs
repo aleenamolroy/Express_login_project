@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 2rem;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+        }
+        .message {
+            margin-top: 1rem;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Welcome, <%= username || 'User' %>!</h1>
+    </div>
+        <br><h3>Email: <%= email || 'email'%></h3>
+
+    <div class="message">
+        <p>You have successfully logged in.</p>
+    </div>
+</body>
+</html>
